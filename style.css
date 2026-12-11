@@ -1345,6 +1345,20 @@ h2 span {
 }
 
 
+.btn-outline {
+
+    border:
+        1px solid var(--navy);
+
+    color:
+        var(--navy);
+
+    background:
+        transparent;
+
+}
+
+
 .business-intro .btn-outline {
 
     border-color:
@@ -3968,8 +3982,15 @@ h2 span {
         padding:
             22px;
 
-    } 
-    
+    }
+
+}
+
+
+/* =========================================================
+   AMBERES INTELLIGENCE · CTA
+========================================================= */
+
 .intelligence-cta {
     display: inline-flex;
     align-items: center;
@@ -4003,11 +4024,15 @@ h2 span {
     cursor: pointer;
 }
 
-}
-
 
 /* Logo compartido entre el sitio corporativo y Amberes Intelligence */
-.beguinage-logo { width: 44px; height: 44px; }
-.beguinage-logo .brand-logo-image { width: 44px; height: 44px; object-fit: contain; display: block; }
-.language-selector a { color: var(--muted); text-decoration: none; font-size: 9px; font-weight: 700; }
+.beguinage-logo { width: auto; height: 40px; }
+.beguinage-logo .brand-logo-image { width: auto; height: 40px; aspect-ratio: 352 / 159; object-fit: contain; display: block; }
+.language-selector { font-size: 11px; }
+.language-selector a { color: var(--muted); text-decoration: none; font-size: 11px; font-weight: 700; padding: 6px 2px; }
 .language-selector a:hover, .language-selector a:focus-visible, .language-selector a.language-active { color: var(--navy); }
+
+@media (max-width: 560px) {
+    .beguinage-logo,
+    .beguinage-logo .brand-logo-image { height: 34px; }
+}
